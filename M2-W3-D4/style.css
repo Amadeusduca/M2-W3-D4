@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: aliceblue;
+}
+h1 {
+    font-family: sans-serif;
+    font-weight: 900;
+    text-align: center;
+    width: 400px;
+}
+.page-title { 
+    padding: 20px;
+    background-image: linear-gradient(to bottom, cadetblue, aliceblue);
+    display: flex;
+    justify-content: center;
+}
+.card {
+    width: 18%;
+    padding: 15px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.card img {
+    width: 100%;
+}
+.title-card {
+    border-bottom: 1px solid gray;
+}
+.title-card h2 {
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+.description-card p {
+    font-family: sans-serif;
+    height: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.footer-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+.shop-button  {
+    background-color: black;
+    border: none;
+    padding: 15px;
+    border-radius: 30px;
+}
+.shop-button a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 800;
+}
+.prezzo p {
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+}
+.prezzo {
+    border-radius: 50px;
+    width: 100px; 
+    text-align: center;
+    background-color: rgb(218, 23, 23);
+}
+.products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    max-width: 100%;
+}
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+}
+footer div {
+    font-family: sans-serif;
+}
+
+input {
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.comment {
+    display: flex;
+    justify-content: center;
+}
+
+.js-change-body {
+    background-color: azure;
+}
+
+
+.hidden {
+    visibility: hidden;
+}
+
+.new-class{
+
+}
